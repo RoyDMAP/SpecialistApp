@@ -19,7 +19,7 @@ struct Specialist: Identifiable {
 
 struct ContentView: View {
     let specialists: [Specialist] = [
-        Specialist(name: "Mary Jane", specialty: "Nails", salaryRange: "$100 - $200", rating: 3.5, imageName: "person.fill"),
+        Specialist(name: "Mary Janes", specialty: "Nails", salaryRange: "$100 - $200", rating: 3.5, imageName: "person.fill"),
         Specialist(name: "Jenny Lopez", specialty: "Lashes", salaryRange: "$50 - $100", rating: 4.5, imageName: "person.fill"),
         Specialist(name: "Carla", specialty: "Hair", salaryRange: "$100 - $200", rating: 4.0, imageName: "person.fill"),
         Specialist(name: "Shane", specialty: "Massage", salaryRange: "$100 - $300", rating: 5.0, imageName: "person.fill"),
