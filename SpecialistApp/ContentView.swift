@@ -162,6 +162,7 @@ struct CategoryView: View {
     
     var body: some View {
         VStack {
+            
             Image(systemName: icon)
                 .resizable()
                 .scaledToFit()
