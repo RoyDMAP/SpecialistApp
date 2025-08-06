@@ -37,7 +37,7 @@ struct ContentView: View {
                     .multilineTextAlignment(.center)
                     .foregroundStyle(Color.white)
                 
-                TextField("Type an specialty", text: .constant(""))
+                TextField("Type a specialty", text: .constant(""))
                     .padding()
                     .textFieldStyle(RoundedBorderTextFieldStyle())
                     .padding()
